@@ -1,0 +1,16 @@
+{
+  "id": "./index.html",
+  "name": "Sofia Feeds & Poultry Supply",
+  "short_name": "Sofia Feeds",
+  "description": "Lokal na inventory, order at customer balance app ng Sofia Feeds and Poultry Supply.",
+  "lang": "fil",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f6f2",
+  "theme_color": "#315b3e",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
